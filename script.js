@@ -15,27 +15,27 @@ form.addEventListener("submit", function(e) {
   document.querySelectorAll(".error").forEach(el => el.textContent = "");
 
   if (name === "") {
-    document.getElementById("nameError").textContent = "Nom requis";
+    document.getElementById("nameError").textContent = "Required name";
     valid = false;
   }
 
   if (!email.includes("@")) {
-    document.getElementById("emailError").textContent = "Email invalide";
+    document.getElementById("emailError").textContent = "Invalid email";
     valid = false;
   }
 
   if (password.length < 6) {
-    document.getElementById("passwordError").textContent = "Mot de passe min 6 caractères";
+    document.getElementById("passwordError").textContent = "Password must at least have 6 caracters";
     valid = false;
   }
 
   if (password !== confirmPassword) {
-    document.getElementById("confirmError").textContent = "Les mots de passe ne correspondent pas";
+    document.getElementById("confirmError").textContent = "The two passwords don't match";
     valid = false;
   }
 
   if (role === "") {
-    document.getElementById("roleError").textContent = "Choisissez un rôle";
+    document.getElementById("roleError").textContent = "Choose a type";
     valid = false;
   }
 
